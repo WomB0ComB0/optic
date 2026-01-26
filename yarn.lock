@@ -3732,7 +3732,7 @@ __metadata:
     fast-deep-equal: "npm:^3.1.3"
     is-url: "npm:^1.2.4"
     jest: "npm:^29.3.1"
-    js-yaml: "npm:^4.1.0"
+    js-yaml: "npm:^4.1.1"
     json-stable-stringify: "npm:^1.0.1"
     lodash.groupby: "npm:^4.6.0"
     lodash.isequal: "npm:^4.5.0"
@@ -3815,7 +3815,7 @@ __metadata:
     is-elevated: "npm:^3.0.0"
     is-url: "npm:^1.2.4"
     jest: "npm:^29.3.1"
-    js-yaml: "npm:^4.1.0"
+    js-yaml: "npm:^4.1.1"
     json-schema-traverse: "npm:^1.0.0"
     json-stable-stringify: "npm:^1.0.1"
     latest-version: "npm:^5"
@@ -8187,6 +8187,17 @@ __metadata:
   bin:
     js-yaml: bin/js-yaml.js
   checksum: 184a24b4eaacfce40ad9074c64fd42ac83cf74d8c8cd137718d456ced75051229e5061b8633c3366b8aada17945a7a356b337828c19da92b51ae62126575018f
+  languageName: node
+  linkType: hard
+
+"js-yaml@npm:^4.1.1":
+  version: 4.1.1
+  resolution: "js-yaml@npm:4.1.1"
+  dependencies:
+    argparse: "npm:^2.0.1"
+  bin:
+    js-yaml: bin/js-yaml.js
+  checksum: 561c7d7088c40a9bb53cc75becbfb1df6ae49b34b5e6e5a81744b14ae8667ec564ad2527709d1a6e7d5e5fa6d483aa0f373a50ad98d42fde368ec4a190d4fae7
   languageName: node
   linkType: hard
 
