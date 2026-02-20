@@ -3680,7 +3680,7 @@ __metadata:
     "@types/semver": "npm:^7.3.10"
     "@useoptic/json-pointer-helpers": "workspace:*"
     "@useoptic/openapi-utilities": "workspace:*"
-    ajv: "npm:^8.6.0"
+    ajv: "npm:^8.18.0"
     ajv-errors: "npm:~3.0.0"
     ajv-formats: "npm:~2.1.0"
     babel-jest: "npm:^29.3.1"
@@ -3724,7 +3724,7 @@ __metadata:
     "@types/lodash.omit": "npm:^4.5.7"
     "@types/node": "npm:^18.0.0"
     "@useoptic/json-pointer-helpers": "workspace:*"
-    ajv: "npm:^8.6.0"
+    ajv: "npm:^8.18.0"
     ajv-errors: "npm:~3.0.0"
     ajv-formats: "npm:~2.1.0"
     babel-jest: "npm:^29.3.1"
@@ -3792,7 +3792,7 @@ __metadata:
     "@useoptic/openapi-utilities": "workspace:*"
     "@useoptic/rulesets-base": "workspace:*"
     "@useoptic/standard-rulesets": "workspace:*"
-    ajv: "npm:^8.6.0"
+    ajv: "npm:^8.18.0"
     ajv-formats: "npm:~2.1.0"
     async-exit-hook: "npm:^2.0.1"
     axax: "npm:^0.2.2"
@@ -3876,7 +3876,7 @@ __metadata:
     "@types/node": "npm:^18.0.0"
     "@useoptic/json-pointer-helpers": "workspace:*"
     "@useoptic/openapi-utilities": "workspace:*"
-    ajv: "npm:^8.6.0"
+    ajv: "npm:^8.18.0"
     babel-jest: "npm:^29.3.1"
     jest: "npm:^29.3.1"
     lodash.pick: "npm:^4.4.0"
@@ -3905,7 +3905,7 @@ __metadata:
     "@types/node": "npm:^18.0.0"
     "@useoptic/openapi-utilities": "workspace:*"
     "@useoptic/rulesets-base": "workspace:*"
-    ajv: "npm:^8.6.0"
+    ajv: "npm:^8.18.0"
     ajv-formats: "npm:~2.1.0"
     babel-jest: "npm:^29.3.1"
     jest: "npm:^29.3.1"
@@ -4076,6 +4076,18 @@ __metadata:
     require-from-string: "npm:^2.0.2"
     uri-js: "npm:^4.2.2"
   checksum: ac4f72adf727ee425e049bc9d8b31d4a57e1c90da8d28bcd23d60781b12fcd6fc3d68db5df16994c57b78b94eed7988f5a6b482fd376dc5b084125e20a0a622e
+  languageName: node
+  linkType: hard
+
+"ajv@npm:^8.18.0":
+  version: 8.18.0
+  resolution: "ajv@npm:8.18.0"
+  dependencies:
+    fast-deep-equal: "npm:^3.1.3"
+    fast-uri: "npm:^3.0.1"
+    json-schema-traverse: "npm:^1.0.0"
+    require-from-string: "npm:^2.0.2"
+  checksum: e7517c426173513a07391be951879932bdf3348feaebd2199f5b901c20f99d60db8cd1591502d4d551dc82f594e82a05c4fe1c70139b15b8937f7afeaed9532f
   languageName: node
   linkType: hard
 
@@ -6267,6 +6279,13 @@ __metadata:
   version: 2.2.0
   resolution: "fast-uri@npm:2.2.0"
   checksum: 2242463c97c187762a6212c59eb9d881832d15210f16923daf40ee66fba06a801f4da7d6f1010fb4da101069ec99aeb2700bbbb3eb89141b2701a54048989a9c
+  languageName: node
+  linkType: hard
+
+"fast-uri@npm:^3.0.1":
+  version: 3.1.0
+  resolution: "fast-uri@npm:3.1.0"
+  checksum: 44364adca566f70f40d1e9b772c923138d47efeac2ae9732a872baafd77061f26b097ba2f68f0892885ad177becd065520412b8ffeec34b16c99433c5b9e2de7
   languageName: node
   linkType: hard
 
